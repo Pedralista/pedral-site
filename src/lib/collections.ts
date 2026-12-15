@@ -834,8 +834,9 @@ export const collections: Collection[] = [
     // Ophion (purple) added 2026-10-28: woven dial echoing the Nyoka
     // bracelet, with a movement choice like Étiquette — Swiss LJP D101 €2,200
     // or Japanese Miyota 9015 converted to hand-wound €1,500. 20 pieces.
-    // Japanese only since 2026-11-07 (Kevin): the Swiss price is off the
-    // page and the checkout allow-list (still in Stripe). Name, prices, stock and case
+    // Japanese only 2026-11-07 → 2026-12-15. Since 2026-12-15 (Kevin):
+    // Swiss LJP D101 only, €2,200, 7.3mm; the Japanese price is off the page
+    // and the checkout allow-list (still in Stripe). Name, prices, stock and case
     // thickness (unchanged at 7.3mm) confirmed by Kevin. A gold sister dial,
     // Ladon, was dropped before launch (Kevin, 2026-10-29); its Stripe
     // prices exist but aren't wired in.
@@ -844,19 +845,19 @@ export const collections: Collection[] = [
     name: "Silhouette",
     metaTitle: "Pedral Silhouette — 39mm Integrated Bracelet, Swiss Hand-Wound | Pedral",
     metaDescription:
-      "Silhouette: a 39mm integrated-bracelet watch on the Nyoka weave, from 7.3mm thin. New woven dial Ophion, Japanese hand-wound, €1,500. Aventurine with hand-set moissanite, €2,200. Stockholm-designed.",
+      "Silhouette: a 39mm integrated-bracelet watch on the Nyoka weave, from 7.3mm thin. New woven dial Ophion, Swiss hand-wound, €2,200. Aventurine with hand-set moissanite, €2,200. Stockholm-designed.",
     tagline: "New",
     hook: "The line, reshaped.",
     descriptionTitle: "One continuous form.",
     description:
-      "Silhouette carries the same idea as Contour: a case and bracelet built as one continuous form, with no break in the line from lug to crown. Here it comes in a new proportion and a new weave. 39mm in diameter and 47.5mm lug to lug, it has a larger, more present footprint than Contour, and at 7.3mm thin (8.5mm for Ophion) the slimness that defines the line carries over. Built in 316L stainless steel, with the same integrated collar fusing case to bracelet.",
+      "Silhouette carries the same idea as Contour: a case and bracelet built as one continuous form, with no break in the line from lug to crown. Here it comes in a new proportion and a new weave. 39mm in diameter and 47.5mm lug to lug, it has a larger, more present footprint than Contour, and at 7.3mm thin the slimness that defines the line carries over. Built in 316L stainless steel, with the same integrated collar fusing case to bracelet.",
     descriptionExtra:
       "Where Contour wears articulated scales, Silhouette moves in Nyoka, a tighter, more fluid link that catches the light in a single continuous ripple rather than a grid. The name comes from nyoka, the Lingala word for snake. The resemblance is intentional: the same logic that drew the integrated-bracelet watches of the 1970s toward reptilian textures, reworked for how we build today.",
     designerNote:
       "I let myself go further on a slightly larger case: Aventurine set with hand-cut moissanite, and Ituri — the studio's own Okapi motif, fired into gold enamel by hand rather than printed, named for the rainforest the animal actually comes from. Then I wanted the weave itself on the dial. Ophion carries the Nyoka pattern from the bracelet straight across the face, with nothing else on it — no indices, no logo.",
     year: 2026,
     tier: "limited",
-    price: 1500, // "From" price on cards: Ophion with the Japanese movement
+    price: 2200, // "From" price on cards: Ophion and Aventurine (Swiss LJP D101)
     stock: 24, // static fallback (sum of variant fallbacks) — live counts come from Redis
     maxStock: 40, // 10 Aventurine + 10 Ituri + 20 Ophion
     edition: "Ophion · Aventurine · Ituri",
@@ -878,13 +879,13 @@ export const collections: Collection[] = [
         { heading: "One surface, wrist to dial" },
         "So the weave doesn't stop at the case. The Nyoka pattern runs from the bracelet straight across the dial, in a deep **purple** that falls to near-black where the weave turns into shadow. No indices, no logo, only two slender hands, so case, bracelet and dial read as one continuous surface.",
         { heading: "Worn like jewellery, built like a watch" },
-        "Underneath, it is still a proper hand-wound watch: a Japanese Miyota 9015 that Pedral converts from automatic to hand-winding. Twenty pieces.",
+        "Underneath, it is still a proper hand-wound watch: the Swiss La Joux-Perret LJP D101, with a 50-hour power reserve. Twenty pieces.",
       ],
     },
     extraFaqs: [
       {
         q: "Which movement is in Ophion?",
-        a: "A Japanese Miyota 9015 that Pedral converts from automatic to hand-winding. With it the case is 8.5mm thick (Aventurine and Ituri, on the Swiss LJP D101, are 7.3mm). Ophion is €1,500, twenty pieces, first come, first served.",
+        a: "The Swiss La Joux-Perret LJP D101, hand-wound, with a 50-hour power reserve, the same movement as Aventurine and Ituri. The case is 7.3mm thin. Ophion is €2,200, twenty pieces, first come, first served.",
       },
       {
         q: "Is the Ophion weave real relief, or an optical effect?",
@@ -892,11 +893,11 @@ export const collections: Collection[] = [
       },
       {
         q: "Will Silhouette fit my wrist?",
-        a: "The Nyoka bracelet fits wrists from 13.5 to 20 cm. The case is 39mm across, 47.5mm lug to lug and 7.3mm thin (Ophion: 8.5mm).",
+        a: "The Nyoka bracelet fits wrists from 13.5 to 20 cm. The case is 39mm across, 47.5mm lug to lug and 7.3mm thin.",
       },
       {
         q: "How is Silhouette different from Contour?",
-        a: "Same idea — case and bracelet as one continuous form — in a larger 39mm case, 47.5mm lug to lug, on the Nyoka weave bracelet instead of Contour's articulated scales. At 7.3mm thin on Aventurine and Ituri, it's as slim as Contour (7.3mm quartz, 7.4mm hand-wound); Ophion, with its Japanese movement, is 8.5mm.",
+        a: "Same idea — case and bracelet as one continuous form — in a larger 39mm case, 47.5mm lug to lug, on the Nyoka weave bracelet instead of Contour's articulated scales. At 7.3mm thin, it's as slim as Contour (7.3mm quartz, 7.4mm hand-wound).",
       },
       {
         q: "Is the Ituri dial hand-painted or printed?",
@@ -913,9 +914,9 @@ export const collections: Collection[] = [
     ],
     specsTitle: "The line, reshaped.",
     specs: {
-      Price: "Ophion: €1,500 · Aventurine: €2,200 · Ituri: €5,000 (fully allocated)",
-      Movement: "Hand-wound · Ophion: Japanese Miyota 9015 converted by Pedral from automatic to hand-winding · Aventurine and Ituri: Swiss La Joux-Perret LJP D101, 50-hour power reserve",
-      Case: "39mm · 47.5mm lug to lug · 7.3mm thin (Ophion: 8.5mm) · 316L stainless steel (Ituri: gold-plated) · integrated collar fusing case to bracelet",
+      Price: "Ophion: €2,200 · Aventurine: €2,200 · Ituri: €5,000 (fully allocated)",
+      Movement: "Swiss La Joux-Perret LJP D101 · hand-wound · 50-hour power reserve",
+      Case: "39mm · 47.5mm lug to lug · 7.3mm thin · 316L stainless steel (Ituri: gold-plated) · integrated collar fusing case to bracelet",
       Bracelet: "Integrated, Nyoka weave",
       Dial: "Ophion (purple): the Nyoka weave carried across the dial, pressed in real raised and recessed relief with a sunburst finish, no indices, no logo · Aventurine: natural stone with hand-set moissanite baguette indices · Ituri: hand-fired gold cloisonné enamel carrying the Okapi motif",
       Crystal: "Sapphire",
@@ -931,7 +932,7 @@ export const collections: Collection[] = [
     ],
     valuePerspectiveTitle: "Where the price goes.",
     valueAnchor:
-      "The LJP D101 is a modern successor to the Peseux/ETA 7001 family with a longer 50-hour reserve, not a higher-grade movement. So what sets the price is the dial: hand-set moissanite stone-setting on Aventurine, and hand-fired gold cloisonné enamel — the studio's namesake motif — on Ituri. Ophion uses the Japanese Miyota 9015 converted to hand-winding, which brings the same case, bracelet and dial in at €1,500.",
+      "The LJP D101 is a modern successor to the Peseux/ETA 7001 family with a longer 50-hour reserve, not a higher-grade movement. So what sets the price is the dial: the Nyoka weave pressed in real relief on Ophion, hand-set moissanite stone-setting on Aventurine, and hand-fired gold cloisonné enamel — the studio's namesake motif — on Ituri.",
     valueComparePrice: "",
     detailStrip: {
       eyebrow: "The Bracelet",
@@ -941,10 +942,10 @@ export const collections: Collection[] = [
     testimonials: [],
     wristFit: {
       caseDiameter: "39mm",
-      thickness: "7.3mm (Ophion 8.5mm)",
+      thickness: "7.3mm",
       lugToLug: "47.5mm",
       wristRange: "13.5–20cm (5.3–7.9\")",
-      note: "39mm in diameter and 47.5mm lug to lug: a larger, more present footprint than Contour, and at 7.3mm thin (Ophion 8.5mm) the slimness that defines the line carries over. The Nyoka weave is integrated into the case, so it follows the wrist as one continuous form.",
+      note: "39mm in diameter and 47.5mm lug to lug: a larger, more present footprint than Contour, and at 7.3mm thin the slimness that defines the line carries over. The Nyoka weave is integrated into the case, so it follows the wrist as one continuous form.",
     },
     newsletterTitle: "Stay close to the studio.",
     newsletterSub: "Updates on Silhouette and future editions. No noise.",
@@ -961,15 +962,15 @@ export const collections: Collection[] = [
       {
         name: "Ophion",
         stripePriceId: "", // unused — every movement choice has its own ID in numeralPriceIds
-        stock: 20, // Japanese movement only (Kevin, 2026-11-07)
-        price: 1500,
+        stock: 20, // Swiss LJP D101 only since 2026-12-15 (Kevin)
+        price: 2200,
         color: "Purple",
         description: "Purple dial carrying the Nyoka weave across the face, pressed in real relief with a sunburst finish. No indices, no logo.",
         image: "/images/silhouette-ophion-v1.jpg",
         heroImage: "/images/silhouette-ophion-v1.jpg",
-        numeralOptions: ["Japanese Hand-Wound"],
+        numeralOptions: ["Swiss Hand-Wound"],
         numeralPriceIds: {
-          "Japanese Hand-Wound": "price_1UVadbCfxE1lSBKRn5qrUnUI", // Silhouette — Ophion · Japanese Hand-Wound (€1,500)
+          "Swiss Hand-Wound": "price_1UVaclCfxE1lSBKRrfhLXk3D", // Silhouette — Ophion · Swiss Hand-Wound (€2,200)
         },
       },
       {
