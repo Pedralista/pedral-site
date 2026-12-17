@@ -238,7 +238,7 @@ export async function POST(req: NextRequest) {
         allowed_countries: [
           "SE", "NO", "DK", "FI", "DE", "NL", "BE", "FR", "IT", "ES",
           "PT", "AT", "CH", "GB", "IE", "PL", "CZ", "SK", "HU", "RO",
-          "US", "CA", "AU", "JP", "SG", "AE", "SA",
+          "US", "CA", "AU", "JP", "SG", "HK", "AE", "SA",
         ],
       },
       phone_number_collection: { enabled: true },
@@ -376,7 +376,7 @@ export async function POST(req: NextRequest) {
       allowed_countries: [
         "SE", "NO", "DK", "FI", "DE", "NL", "BE", "FR", "IT", "ES",
         "PT", "AT", "CH", "GB", "IE", "PL", "CZ", "SK", "HU", "RO",
-        "US", "CA", "AU", "JP", "SG", "AE", "SA",
+        "US", "CA", "AU", "JP", "SG", "HK", "AE", "SA",
       ],
     },
     // A community code applies its coupon directly; otherwise show Stripe's
