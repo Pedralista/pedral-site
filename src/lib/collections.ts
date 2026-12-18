@@ -1004,7 +1004,7 @@ export const collections: Collection[] = [
     // New model, opened for full-payment pre-order Oct 2026 while still at
     // prototype stage (prototype late Q4 2026 / early Q1 2027, estimated
     // delivery late Q1 / early Q2 2027, first come first served — confirmed
-    // by Kevin 2026-10-25). Main line: Bourgogne and Ambiance are Swiss
+    // by Kevin 2026-10-25). Main line: Bourgogne (and Ambiance until 2026-12-18) are Swiss
     // hand-wound LJP D101, €1,800; Soirée and Nocturne are Japanese
     // hand-wound (Pedral-modified Miyota 9015), €1,100 (Kevin, 2026-11-07;
     // one movement per dial, shown as a single Movement option). Group-of-10 prices
@@ -1028,7 +1028,7 @@ export const collections: Collection[] = [
     name: "Étiquette",
     metaTitle: "Pedral Étiquette — Art Deco Rectangular Dress Watch, 27 × 43.7mm | Pedral",
     metaDescription:
-      "Étiquette: a 27 × 43.7mm golden-ratio rectangular dress watch, 6.9–7.3mm (preliminary), with concentric CNC-machined grooves. Two new mosaic dials, ten of each: Vermaïque in a rose-gold-plated case, Japanese hand-wound, €1,400; Mopao in steel with custom Roman numerals, Swiss LJP D101, €2,000. Also Nocturne (Japanese, €1,100) and Ambiance (Swiss, €1,800). Pre-order now.",
+      "Étiquette: a 27 × 43.7mm golden-ratio rectangular dress watch, 6.9–7.3mm (preliminary), with concentric CNC-machined grooves. Two new mosaic dials, ten of each: Vermaïque in a rose-gold-plated case, Japanese hand-wound, €1,400; Mopao in steel with custom Roman numerals, Swiss LJP D101, €2,000. Also Nocturne and Ambiance (Japanese, €1,100). Pre-order now.",
     tagline: "Pre-order",
     hook: "Good taste. Questionable manners.",
     descriptionTitle: "A study in proportion. An exercise in irreverence.",
@@ -1067,8 +1067,8 @@ export const collections: Collection[] = [
     ],
     specsTitle: "Not for everyone.",
     specs: {
-      Price: "Vermaïque: €1,400 (Japanese hand-wound) · Mopao: €2,000 (Swiss hand-wound) · Nocturne: €1,100 (Japanese hand-wound) · Ambiance: €1,800 (Swiss hand-wound)",
-      Movement: "Hand-wound · Hours and minutes · Vermaïque and Nocturne: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Mopao and Ambiance: La Joux-Perret LJP D101, Swiss, 50-hour power reserve",
+      Price: "Vermaïque: €1,400 (Japanese hand-wound) · Mopao: €2,000 (Swiss hand-wound) · Nocturne: €1,100 (Japanese hand-wound) · Ambiance: €1,100 (Japanese hand-wound)",
+      Movement: "Hand-wound · Hours and minutes · Vermaïque, Nocturne and Ambiance: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Mopao: La Joux-Perret LJP D101, Swiss, 50-hour power reserve",
       Case: "27 × 43.7mm · Golden ratio proportions · 6.9–7.3mm thick (preliminary) · Curved to follow the wrist · Subtly asymmetrical rectangle · 316L stainless steel · Vermaïque: rose-gold plated",
       "Case Detail": "Concentric CNC-machined grooves · Brushed surfaces, polished bevels",
       Dial: "Mosaic of small square tiles shading from silver through gold to rose · Vermaïque: no numerals, only the Pedral name · Mopao: custom distorted Roman numerals and Pedral's signature inner dial frame · Nocturne: black onyx with ivory musical-note indices · Ambiance: ivory with colourful musical-note indices · Soirée and Bourgogne: fully allocated · Famille Royale (Royal Aubergine lacquer, champagne-gold numerals) reserved for existing owners",
@@ -1100,7 +1100,7 @@ export const collections: Collection[] = [
     extraFaqs: [
       {
         q: "What will it cost?",
-        a: "Every Étiquette is hand-wound, and each dial comes with one movement. Vermaïque is €1,400, powered by a Miyota 9015 that Pedral converts from automatic to manual winding and reworks into a rectangular movement (27 × 20.6 × 3.5 mm). Mopao is €2,000, powered by the Swiss La Joux-Perret LJP D101. Ten of each. Nocturne (€1,100, Japanese) and Ambiance (€1,800, Swiss) are still available. Soirée and Bourgogne are fully allocated.",
+        a: "Every Étiquette is hand-wound, and each dial comes with one movement. Vermaïque is €1,400, powered by a Miyota 9015 that Pedral converts from automatic to manual winding and reworks into a rectangular movement (27 × 20.6 × 3.5 mm). Mopao is €2,000, powered by the Swiss La Joux-Perret LJP D101. Ten of each. Nocturne and Ambiance (€1,100, Japanese) are still available. Soirée and Bourgogne are fully allocated.",
       },
       {
         q: "Does it come with the bracelet?",
@@ -1186,11 +1186,16 @@ export const collections: Collection[] = [
       },
       {
         name: "Ambiance",
-        stripePriceId: "price_1UUFCICfxE1lSBKRHBF1I95p", // Étiquette — Ambiance · Swiss Hand-Wound (€1,800)
-        stock: 9, // still available (Kevin, 2026-11-23); No. 06 sold (Josh)
-        price: 1800,
-        numeralOptions: ["Swiss Hand-Wound"],
-        description: "Ivory dial with colourful musical-note indices and blue hands. The one with questionable manners.",
+        // Japanese only since 2026-12-18 (Kevin): the Harden order (J0016 H) has 1 Swiss,
+        // already sold (No. 06, Josh), and 9 Japanese.
+        stripePriceId: "price_1UUFARCfxE1lSBKREzsyJnrM", // Étiquette — Ambiance · Japanese Hand-Wound (€1,100)
+        stock: 9, // still available (Kevin, 2026-11-23); No. 06 sold (Swiss)
+        price: 1100,
+        numeralOptions: ["Japanese Hand-Wound"],
+        numeralPriceIds: {
+          "Japanese Hand-Wound": "price_1UUFARCfxE1lSBKREzsyJnrM", // Étiquette — Ambiance · Japanese Hand-Wound (€1,100)
+        },
+        description: "Ivory dial with colourful musical-note indices, a red hour hand and a blue minute hand. The one with questionable manners.",
         image: "/images/etiquette-ambiance-angle-v2.jpg", // Pose 8 bracelet
         heroImage: "/images/etiquette-ambiance-front-strap-v2.jpg", // Pose 1 strap
         heroImages: ["/images/etiquette-ambiance-front-strap-v2.jpg", "/images/etiquette-ambiance-front-bracelet-v2.jpg"], // Pose 1 strap ↔ bracelet
