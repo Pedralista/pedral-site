@@ -991,7 +991,7 @@ export const collections: Collection[] = [
     name: "Étiquette",
     metaTitle: "Pedral Étiquette — Art Deco Rectangular Dress Watch, 27 × 43.7mm | Pedral",
     metaDescription:
-      "Étiquette: a 27 × 43.7mm golden-ratio rectangular dress watch, 6.9–7.3mm (preliminary), with concentric CNC-machined grooves. Two new mosaic dials, ten of each: Vermaïque in a rose-gold-plated case, Japanese hand-wound, €1,400; Mopao in steel with custom Roman numerals, Swiss LJP D101, €2,000. Pre-order now.",
+      "Étiquette: a 27 × 43.7mm golden-ratio rectangular dress watch, 6.9–7.3mm (preliminary), with concentric CNC-machined grooves and custom Roman numerals. Soirée, black onyx and gold, Japanese hand-wound, €1,100; Bourgogne, burgundy and silver, Swiss LJP D101, €1,800. Ten of each. Pre-order now.",
     tagline: "Pre-order",
     hook: "Good taste. Questionable manners.",
     descriptionTitle: "A study in proportion. An exercise in irreverence.",
@@ -1003,12 +1003,10 @@ export const collections: Collection[] = [
       "Good design, much like good manners, is knowing the rules. And knowing precisely when to break them.",
     year: 2026,
     tier: "signature",
-    price: 1400, // "From" price: Vermaïque (Japanese)
-    stock: 20, // sum of the variant (dial) stocks below: Vermaïque 10 + Mopao 10 (the two note dials off the site since 2026-12-18, Kevin)
-    maxStock: 60, // 10 pieces of each dial (Kevin, 2026-10-30); 6 dials since the mosaics (2026-11-23)
-    // Soirée and Bourgogne are fully allocated; Nocturne and Ambiance stay on
-    // sale next to the mosaics (Kevin, 2026-11-23). Sold-out dials say this
-    // instead of "Sold out".
+    price: 1100, // "From" price: Soirée (Japanese)
+    stock: 16, // sum of the variant (dial) stocks below: Soirée 8 + Bourgogne 8. Since 2026-12-18 (Kevin): mosaics and note dials off the site, Soirée + Bourgogne on sale again
+    maxStock: 20, // 10 pieces of each dial (Kevin, 2026-10-30); Soirée + Bourgogne since 2026-12-18
+    // Sold-out dials say this instead of "Sold out".
     soldOutLabel: "Fully allocated",
     edition: "10 per dial · Pre-order · First run",
     hideEditionSize: true,
@@ -1030,18 +1028,18 @@ export const collections: Collection[] = [
     ],
     specsTitle: "Not for everyone.",
     specs: {
-      Price: "Vermaïque: €1,400 (Japanese hand-wound) · Mopao: €2,000 (Swiss hand-wound)",
-      Movement: "Hand-wound · Hours and minutes · Vermaïque: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Mopao: La Joux-Perret LJP D101, Swiss, 50-hour power reserve",
-      Case: "27 × 43.7mm · Golden ratio proportions · 6.9–7.3mm thick (preliminary) · Curved to follow the wrist · Subtly asymmetrical rectangle · 316L stainless steel · Vermaïque: rose-gold plated",
+      Price: "Soirée: €1,100 (Japanese hand-wound) · Bourgogne: €1,800 (Swiss hand-wound)",
+      Movement: "Hand-wound · Hours and minutes · Soirée: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Bourgogne: La Joux-Perret LJP D101, Swiss, 50-hour power reserve",
+      Case: "27 × 43.7mm · Golden ratio proportions · 6.9–7.3mm thick (preliminary) · Curved to follow the wrist · Subtly asymmetrical rectangle · 316L stainless steel",
       "Case Detail": "Concentric CNC-machined grooves · Brushed surfaces, polished bevels",
-      Dial: "Mosaic of small square tiles shading from silver through gold to rose · Vermaïque: no numerals, only the Pedral name · Mopao: custom distorted Roman numerals and Pedral's signature inner dial frame · Soirée and Bourgogne: fully allocated · Famille Royale (Royal Aubergine lacquer, champagne-gold numerals) reserved for existing owners",
+      Dial: "Custom distorted Roman numerals and Pedral's signature inner dial frame · Soirée: black onyx, numerals and hands in gold · Bourgogne: burgundy lacquer, numerals in silver · Famille Royale (Royal Aubergine lacquer, champagne-gold numerals) reserved for existing owners",
       Hands: "Polished dress-watch hands",
       Crown: "Pedral signature geodesic crown",
       Crystal: "Sapphire with anti-reflective coating",
       Caseback: "Sapphire display caseback · Shows the movement",
       "Water Resist.": "5 ATM / 50 metres",
       Strap: "Premium leather, lizard-pattern or Epsom · 20mm tapering to 18mm · Custom-fitted concealed lugs · Polished pin buckle",
-      Bracelet: "Included · Custom-designed stainless steel bracelet, rose-gold plated on Vermaïque · 20mm tapering to 18mm · Grooved links echoing the case · Removable links for sizing · Butterfly clasp with quick-adjust",
+      Bracelet: "Included · Custom-designed stainless steel bracelet · 20mm tapering to 18mm · Grooved links echoing the case · Removable links for sizing · Butterfly clasp with quick-adjust",
       Status: "Pre-order · Estimated delivery late Q1 / early Q2 2027, in order of purchase · Final specifications subject to prototype development",
     },
     boxContents: [],
@@ -1063,11 +1061,11 @@ export const collections: Collection[] = [
     extraFaqs: [
       {
         q: "What will it cost?",
-        a: "Every Étiquette is hand-wound, and each dial comes with one movement. Vermaïque is €1,400, powered by a Miyota 9015 that Pedral converts from automatic to manual winding and reworks into a rectangular movement (27 × 20.6 × 3.5 mm). Mopao is €2,000, powered by the Swiss La Joux-Perret LJP D101. Ten of each. Soirée and Bourgogne are fully allocated.",
+        a: "Every Étiquette is hand-wound, and each dial comes with one movement. Soirée is €1,100, powered by a Miyota 9015 that Pedral converts from automatic to manual winding and reworks into a rectangular movement (27 × 20.6 × 3.5 mm). Bourgogne is €1,800, powered by the Swiss La Joux-Perret LJP D101. Ten of each.",
       },
       {
         q: "Does it come with the bracelet?",
-        a: "Yes. Vermaïque and Mopao each come with both the custom-fitted leather strap and the custom-designed bracelet shown here, at no extra cost; on Vermaïque the bracelet is rose-gold plated to match the case. Like the strap, the bracelet tapers from 20 mm to 18 mm, its links are removable so it can be sized to your wrist, and the butterfly clasp has a quick-adjust function for fine-tuning the fit. Final specifications are subject to prototype development.",
+        a: "Yes. Every Étiquette comes with both the custom-fitted leather strap and the custom-designed bracelet, at no extra cost. Like the strap, the bracelet tapers from 20 mm to 18 mm, its links are removable so it can be sized to your wrist, and the butterfly clasp has a quick-adjust function for fine-tuning the fit. Final specifications are subject to prototype development.",
       },
       {
         q: "When will it be delivered?",
@@ -1080,8 +1078,8 @@ export const collections: Collection[] = [
     ],
     newsletterTitle: "Follow Étiquette from prototype to wrist.",
     newsletterSub: "Prototype updates and studio news. No noise.",
-    image: "/images/etiquette-vermaique-front-v2.jpg",
-    heroImage: "/images/etiquette-vermaique-front-v2.jpg",
+    image: "/images/etiquette-soiree-gold-v3.jpg",
+    heroImage: "/images/etiquette-soiree-gold-v3.jpg",
     heroFit: "contain",
     // Mosaic dials (Kevin, 2026-11-23), one pose = one picture per dial:
     // hero Pose 1 alternating strap ↔ bracelet, picker Pose 8 bracelet,
@@ -1091,48 +1089,22 @@ export const collections: Collection[] = [
     heroIntervalMs: 3000,
     heroFadeMs: 1500,
     heroAllFrames: true,
-    detailImage: "/images/etiquette-vermaique-macro.jpg", // Pose 2 mosaic gold
+    detailImage: "/images/etiquette-soiree-macro.jpg",
     detailImages: [
-      "/images/etiquette-vermaique-macro.jpg", // Pose 2 mosaic gold
-      "/images/etiquette-mopao-macro.jpg", // Pose 2 mosaic steel
+      "/images/etiquette-soiree-macro.jpg",
+      "/images/etiquette-bourgogne-macro.jpg",
     ],
     galleryImages: [
-      "/images/etiquette-mopao-flat-strap.jpg", // Pose 5 strap mosaic steel
-      "/images/etiquette-vermaique-front-strap-wide.jpg", // Pose 7 strap mosaic gold
-      "/images/etiquette-gold-profile.jpg", // Pose 4 gold
-      "/images/etiquette-mopao-front-bracelet.jpg", // Pose 7 bracelet mosaic steel
-      "/images/etiquette-gold-caseback.jpg", // Pose 3 gold, open caseback
-      "/images/etiquette-vermaique-flat.jpg", // Pose 5 bracelet mosaic gold
+      "/images/etiquette-profile-strap.jpg", // steel profile, strap
+      "/images/etiquette-caseback-bracelet.jpg", // steel, open caseback, bracelet
     ],
     galleryAspect: "16 / 9",
-    galleryColumns: 3, // 3 × 2: mosaics only since 2026-12-18
+    galleryColumns: 2, // steel shots only since 2026-12-18 (mosaics off the site)
     variants: [
-      {
-        name: "Vermaïque",
-        stripePriceId: "price_1UeutrCfxE1lSBKRIfSEMB9z", // Étiquette — Vermaïque · Japanese Hand-Wound (€1,400)
-        stock: 10,
-        price: 1400,
-        numeralOptions: ["Japanese Hand-Wound"],
-        description: "Vermeil and mosaïque, run together. A mosaic of small square tiles shading from silver through gold to rose, with no numerals, only the Pedral name. Rose-gold-plated case.",
-        image: "/images/etiquette-vermaique-angle-v2.jpg", // Pose 8 mosaic gold
-        heroImage: "/images/etiquette-vermaique-front-v2.jpg", // Pose 1 mosaic gold
-        heroImages: ["/images/etiquette-vermaique-front-strap-v2.jpg", "/images/etiquette-vermaique-front-v2.jpg"], // Pose 1 strap ↔ bracelet
-      },
-      {
-        name: "Mopao",
-        stripePriceId: "price_1UeuucCfxE1lSBKRkZtMLelR", // Étiquette — Mopao · Swiss Hand-Wound (€2,000)
-        stock: 10,
-        price: 2000,
-        numeralOptions: ["Swiss Hand-Wound"],
-        description: "Mopao is Lingala for the boss. The same mosaic, silver to gold to rose, beneath custom distorted Roman numerals and Pedral's signature inner dial frame. Steel case.",
-        image: "/images/etiquette-mopao-angle-v2.jpg", // Pose 8 mosaic steel
-        heroImage: "/images/etiquette-mopao-front-v2.jpg", // Pose 1 mosaic steel
-        heroImages: ["/images/etiquette-mopao-front-strap-v2.jpg", "/images/etiquette-mopao-front-v2.jpg"], // Pose 1 strap ↔ bracelet
-      },
       {
         name: "Soirée",
         stripePriceId: "price_1UUF1JCfxE1lSBKRMKslTe28", // Étiquette — Soirée · Japanese Hand-Wound (€1,100), Japanese only since 2026-11-07 (Kevin)
-        stock: 0, // fully allocated (Kevin, 2026-11-23)
+        stock: 8, // on sale again 2026-12-18 (Kevin); No. 01 + 06 sold
         price: 1100,
         numeralOptions: ["Japanese Hand-Wound"],
         numeralPriceIds: {
@@ -1145,7 +1117,7 @@ export const collections: Collection[] = [
       {
         name: "Bourgogne",
         stripePriceId: "price_1UUF5hCfxE1lSBKRu70dLbhe", // Étiquette — Bourgogne · Swiss Hand-Wound (€1,800)
-        stock: 0, // fully allocated (Kevin, 2026-11-23)
+        stock: 8, // on sale again 2026-12-18 (Kevin); No. 01 + 02 sold (+1 Japanese, no number)
         price: 1800,
         numeralOptions: ["Swiss Hand-Wound"],
         description: "Burgundy dial, custom distorted Roman numerals in silver.",
