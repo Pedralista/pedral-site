@@ -46,7 +46,7 @@ const VALID_PRICE_IDS = new Set([
   "price_1UUPTrCfxE1lSBKRy4L1h1fg", // Étiquette Bangla — Ekushey (€1,100)
   "price_1UUPNOCfxE1lSBKR7Zr4TfjN", // Étiquette Bangla — Sondhya (€1,100)
   "price_1UWa1JCfxE1lSBKR42mXohEr", // Étiquette Eastern Arabic — Noor (€1,100)
-  "price_1UUl4sCfxE1lSBKREY3afrAq", // Étiquette Famille Royale · Japanese Hand-Wound (€1,100)
+  // Famille Royale · Japanese (price_1UUl4sCfxE1lSBKREY3afrAq) removed 2026-12-18: Japanese cap on the Harden order reached
   "price_1UUl5lCfxE1lSBKRRJDXaq90", // Étiquette Famille Royale · Swiss Hand-Wound (€1,800)
 ]);
 

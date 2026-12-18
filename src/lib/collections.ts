@@ -1256,7 +1256,7 @@ export const collections: Collection[] = [
       "Every Pedral owner took a chance on an independent studio before there was a reason to. This one is for them. Good design, much like good manners, is knowing the rules — and knowing whom to thank.",
     year: 2026,
     tier: "limited",
-    price: 1100,
+    price: 1800, // Swiss only since 2026-12-18: the 14 Japanese on the Harden order are all sold (Kevin)
     stock: 21,
     maxStock: 21,
     edition: "Owners only · Choose your number",
@@ -1273,7 +1273,7 @@ export const collections: Collection[] = [
     reassurance: [
       "Owners only · 21 numbered pieces · Choose your number",
       "Leather strap and steel bracelet, both included",
-      "Sapphire crystal · 316L steel · Hand-wound: modified Miyota 9015 or Swiss LJP D101",
+      "Sapphire crystal · 316L steel · Hand-wound: Swiss LJP D101",
       "Direct communication with Kevin — not a support team",
       "Tracked & insured shipping",
     ],
@@ -1293,7 +1293,7 @@ export const collections: Collection[] = [
     },
     specsTitle: "Kept in the family.",
     specs: {
-      Movement: "Hand-wound · Hours and minutes · Japanese: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Swiss: La Joux-Perret LJP D101, 50-hour power reserve",
+      Movement: "Hand-wound · Hours and minutes · Swiss: La Joux-Perret LJP D101, 50-hour power reserve · The Japanese hand-wound pieces are fully allocated",
       Case: "27 × 43.7mm · Golden ratio proportions · 6.9–7.3mm thick (preliminary) · Curved to follow the wrist · Subtly asymmetrical rectangle · 316L stainless steel",
       "Case Detail": "Concentric CNC-machined grooves · Brushed surfaces, polished bevels",
       Dial: "Famille Royale · Royal Aubergine lacquer · Custom distorted Roman numerals as champagne-gold appliqués, matching hands · Pedral signature inner dial frame",
@@ -1373,14 +1373,15 @@ export const collections: Collection[] = [
         name: "Famille Royale",
         stripePriceId: "", // unused — every movement choice has its own ID in numeralPriceIds
         stock: 21,
-        price: 1100,
+        price: 1800,
         description: "Royal Aubergine lacquer dial with custom distorted Roman numerals as champagne-gold appliqués. For existing Pedral owners only.",
         image: "/images/etiquette-fr-portrait-angle-bracelet.jpg",
         heroImage: "/images/etiquette-fr-portrait.jpg",
-        numeralOptions: ["Japanese Hand-Wound", "Swiss Hand-Wound"],
+        // Movement cap = the Harden order (J0016 A: 14 Japanese + 7 Swiss). Japanese
+        // is full (14 sold by 2026-12-18), so only Swiss is offered (Kevin).
+        numeralOptions: ["Swiss Hand-Wound"],
         numeralPrices: { "Swiss Hand-Wound": 1800 },
         numeralPriceIds: {
-          "Japanese Hand-Wound": "price_1UUl4sCfxE1lSBKREY3afrAq", // Étiquette Famille Royale · Japanese Hand-Wound (€1,100)
           "Swiss Hand-Wound": "price_1UUl5lCfxE1lSBKRRJDXaq90", // Étiquette Famille Royale · Swiss Hand-Wound (€1,800)
         },
       },
