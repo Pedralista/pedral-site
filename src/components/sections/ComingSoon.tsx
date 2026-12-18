@@ -15,7 +15,7 @@ const upcoming = [
   {
     label: "Silhouette · New",
     title: "The line, reshaped.",
-    desc: "Contour's idea in a new proportion: 39mm, 7.3mm thin, on the Nyoka weave, Swiss hand-wound. New: Ophion, the weave carried onto the dial. Aventurine, hand-set with moissanite.",
+    desc: "Contour's idea in a new proportion: 39mm, 7.3mm thin, on the Nyoka weave, Swiss hand-wound. Aventurine, hand-set with moissanite.",
     eta: "Reservations open · €2,200",
     href: "/collections/silhouette",
   },

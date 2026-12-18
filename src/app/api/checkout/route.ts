@@ -31,11 +31,10 @@ const VALID_PRICE_IDS = new Set([
   "price_1TyJgICfxE1lSBKRRyl9DzAp", // Contour Sodalite (dial developed with Seconds Society, €895)
   "price_1UBz4bCfxE1lSBKRxoKbUr0w", // Silhouette — Aventurine (€2,200), formerly Contour 39mm
   "price_1UBz7uCfxE1lSBKRLZGUEFVq", // Silhouette — Ituri (€5,000), formerly Contour 39mm
-  "price_1UVaclCfxE1lSBKRrfhLXk3D", // Silhouette — Ophion · Swiss Hand-Wound LJP D101 (€2,200), since 2026-12-15
+  // Silhouette Ophion (price_1UVaclCfxE1lSBKRrfhLXk3D) removed 2026-12-18: not for sale (Kevin)
   "price_1UUF1JCfxE1lSBKRMKslTe28", // Étiquette — Soirée · Japanese Hand-Wound (€1,100)
   "price_1UUF5hCfxE1lSBKRu70dLbhe", // Étiquette — Bourgogne · Swiss Hand-Wound (€1,800)
-  "price_1UUF7cCfxE1lSBKRNbpTOgfk", // Étiquette — Nocturne · Japanese Hand-Wound (€1,100)
-  "price_1UUFARCfxE1lSBKREzsyJnrM", // Étiquette — Ambiance · Japanese Hand-Wound (€1,100), since 2026-12-18 (Swiss cap of 1 reached)
+  // Étiquette Nocturne + Ambiance removed 2026-12-18: not for sale (Kevin)
   "price_1UeutrCfxE1lSBKRIfSEMB9z", // Étiquette — Vermaïque · Japanese Hand-Wound (€1,400)
   "price_1UeuucCfxE1lSBKRkZtMLelR", // Étiquette — Mopao · Swiss Hand-Wound (€2,000)
   // Étiquette numeral editions (standalone pages)

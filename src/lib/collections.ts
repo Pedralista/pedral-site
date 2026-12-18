@@ -831,6 +831,7 @@ export const collections: Collection[] = [
     // €1,150 (Ronda 1063, same case) — needs a real Stripe price + stock
     // before it can be added as a variant.
     //
+    // Ophion: REMOVED from the site 2026-12-18 (Kevin: not for sale). History:
     // Ophion (purple) added 2026-10-28: woven dial echoing the Nyoka
     // bracelet, with a movement choice like Étiquette — Swiss LJP D101 €2,200
     // or Japanese Miyota 9015 converted to hand-wound €1,500. 20 pieces.
@@ -845,7 +846,7 @@ export const collections: Collection[] = [
     name: "Silhouette",
     metaTitle: "Pedral Silhouette — 39mm Integrated Bracelet, Swiss Hand-Wound | Pedral",
     metaDescription:
-      "Silhouette: a 39mm integrated-bracelet watch on the Nyoka weave, from 7.3mm thin. New woven dial Ophion, Swiss hand-wound, €2,200. Aventurine with hand-set moissanite, €2,200. Stockholm-designed.",
+      "Silhouette: a 39mm integrated-bracelet watch on the Nyoka weave, 7.3mm thin. Aventurine with hand-set moissanite, Swiss hand-wound, €2,200. Stockholm-designed.",
     tagline: "New",
     hook: "The line, reshaped.",
     descriptionTitle: "One continuous form.",
@@ -854,13 +855,13 @@ export const collections: Collection[] = [
     descriptionExtra:
       "Where Contour wears articulated scales, Silhouette moves in Nyoka, a tighter, more fluid link that catches the light in a single continuous ripple rather than a grid. The name comes from nyoka, the Lingala word for snake. The resemblance is intentional: the same logic that drew the integrated-bracelet watches of the 1970s toward reptilian textures, reworked for how we build today.",
     designerNote:
-      "I let myself go further on a slightly larger case: Aventurine set with hand-cut moissanite, and Ituri — the studio's own Okapi motif, fired into gold enamel by hand rather than printed, named for the rainforest the animal actually comes from. Then I wanted the weave itself on the dial. Ophion carries the Nyoka pattern from the bracelet straight across the face, with nothing else on it — no indices, no logo.",
+      "I let myself go further on a slightly larger case: Aventurine set with hand-cut moissanite, and Ituri — the studio's own Okapi motif, fired into gold enamel by hand rather than printed, named for the rainforest the animal actually comes from.",
     year: 2026,
     tier: "limited",
-    price: 2200, // "From" price on cards: Ophion and Aventurine (Swiss LJP D101)
+    price: 2200, // "From" price on cards: Aventurine (Swiss LJP D101)
     stock: 24, // static fallback (sum of variant fallbacks) — live counts come from Redis
-    maxStock: 40, // 10 Aventurine + 10 Ituri + 20 Ophion
-    edition: "Ophion · Aventurine · Ituri",
+    maxStock: 20, // 10 Aventurine + 10 Ituri (third dial taken off the site 2026-12-18, Kevin)
+    edition: "Aventurine · Ituri",
     badge: "New · Reserve Yours",
     urgencyTag: "A few pieces remain",
     variantLabel: "Dial",
@@ -868,29 +869,10 @@ export const collections: Collection[] = [
     reserveButtonLabel: "Reserve Yours",
     shipsBy: "Ships end of Q1 2027",
     // Every dial individually numbered, buyer picks the number (Kevin,
-    // 2026-11-07). Ophion 1–20; Aventurine and Ituri 1–10 (variant overrides).
-    editionNumbers: 20,
+    // 2026-11-07). Aventurine and Ituri 1–10.
+    editionNumbers: 10,
     editionNumbersPerDial: true,
-    story: {
-      eyebrow: "Ophion",
-      title: "Unmistakable from across a room.",
-      paragraphs: [
-        "I wanted Ophion to sit closer to high jewellery than to watchmaking as usual. The pieces I keep coming back to are the ones you recognise from across a room before you can make out a single detail: a bracelet, a texture, a colour. I wanted something unmistakable in that way, a watch you know by its silhouette alone.",
-        { heading: "One surface, wrist to dial" },
-        "So the weave doesn't stop at the case. The Nyoka pattern runs from the bracelet straight across the dial, in a deep **purple** that falls to near-black where the weave turns into shadow. No indices, no logo, only two slender hands, so case, bracelet and dial read as one continuous surface.",
-        { heading: "Worn like jewellery, built like a watch" },
-        "Underneath, it is still a proper hand-wound watch: the Swiss La Joux-Perret LJP D101, with a 50-hour power reserve. Twenty pieces.",
-      ],
-    },
     extraFaqs: [
-      {
-        q: "Which movement is in Ophion?",
-        a: "The Swiss La Joux-Perret LJP D101, hand-wound, with a 50-hour power reserve, the same movement as Aventurine and Ituri. The case is 7.3mm thin. Ophion is €2,200, twenty pieces, first come, first served.",
-      },
-      {
-        q: "Is the Ophion weave real relief, or an optical effect?",
-        a: "Real relief. The dial is pressed, so the weave has genuinely raised and recessed areas, and the sunburst finish makes the light move across it as you turn your wrist.",
-      },
       {
         q: "Will Silhouette fit my wrist?",
         a: "The Nyoka bracelet fits wrists from 13.5 to 20 cm. The case is 39mm across, 47.5mm lug to lug and 7.3mm thin.",
@@ -914,11 +896,11 @@ export const collections: Collection[] = [
     ],
     specsTitle: "The line, reshaped.",
     specs: {
-      Price: "Ophion: €2,200 · Aventurine: €2,200 · Ituri: €5,000 (fully allocated)",
+      Price: "Aventurine: €2,200 · Ituri: €5,000 (fully allocated)",
       Movement: "Swiss La Joux-Perret LJP D101 · hand-wound · 50-hour power reserve",
       Case: "39mm · 47.5mm lug to lug · 7.3mm thin · 316L stainless steel (Ituri: gold-plated) · integrated collar fusing case to bracelet",
       Bracelet: "Integrated, Nyoka weave",
-      Dial: "Ophion (purple): the Nyoka weave carried across the dial, pressed in real raised and recessed relief with a sunburst finish, no indices, no logo · Aventurine: natural stone with hand-set moissanite baguette indices · Ituri: hand-fired gold cloisonné enamel carrying the Okapi motif",
+      Dial: "Aventurine: natural stone with hand-set moissanite baguette indices · Ituri: hand-fired gold cloisonné enamel carrying the Okapi motif",
       Crystal: "Sapphire",
       Caseback: "Sapphire display caseback",
       "Water Resist.": "5 ATM / 50 meters",
@@ -932,7 +914,7 @@ export const collections: Collection[] = [
     ],
     valuePerspectiveTitle: "Where the price goes.",
     valueAnchor:
-      "The LJP D101 is a modern successor to the Peseux/ETA 7001 family with a longer 50-hour reserve, not a higher-grade movement. So what sets the price is the dial: the Nyoka weave pressed in real relief on Ophion, hand-set moissanite stone-setting on Aventurine, and hand-fired gold cloisonné enamel — the studio's namesake motif — on Ituri.",
+      "The LJP D101 is a modern successor to the Peseux/ETA 7001 family with a longer 50-hour reserve, not a higher-grade movement. So what sets the price is the dial: hand-set moissanite stone-setting on Aventurine, and hand-fired gold cloisonné enamel — the studio's namesake motif — on Ituri.",
     valueComparePrice: "",
     detailStrip: {
       eyebrow: "The Bracelet",
@@ -949,30 +931,11 @@ export const collections: Collection[] = [
     },
     newsletterTitle: "Stay close to the studio.",
     newsletterSub: "Updates on Silhouette and future editions. No noise.",
-    image: "/images/silhouette-ophion-v1.jpg",
+    image: "/images/silhouette-aventurine-v1.jpg",
     heroImage: "/images/silhouette-aventurine-v1.jpg",
     heroFit: "contain",
     detailImage: "/images/contour-ituri-wrist-v1.jpg",
-    galleryImages: [
-      "/images/silhouette-ophion-leather-v1.jpg",
-      "/images/silhouette-ophion-flatlay-v1.jpg",
-    ],
-    galleryAspect: "16 / 9", // landscape leather shots, shown whole (Kevin)
     variants: [
-      {
-        name: "Ophion",
-        stripePriceId: "", // unused — every movement choice has its own ID in numeralPriceIds
-        stock: 20, // Swiss LJP D101 only since 2026-12-15 (Kevin)
-        price: 2200,
-        color: "Purple",
-        description: "Purple dial carrying the Nyoka weave across the face, pressed in real relief with a sunburst finish. No indices, no logo.",
-        image: "/images/silhouette-ophion-v1.jpg",
-        heroImage: "/images/silhouette-ophion-v1.jpg",
-        numeralOptions: ["Swiss Hand-Wound"],
-        numeralPriceIds: {
-          "Swiss Hand-Wound": "price_1UVaclCfxE1lSBKRrfhLXk3D", // Silhouette — Ophion · Swiss Hand-Wound (€2,200)
-        },
-      },
       {
         name: "Aventurine",
         stripePriceId: "price_1UBz4bCfxE1lSBKRxoKbUr0w",
@@ -1028,7 +991,7 @@ export const collections: Collection[] = [
     name: "Étiquette",
     metaTitle: "Pedral Étiquette — Art Deco Rectangular Dress Watch, 27 × 43.7mm | Pedral",
     metaDescription:
-      "Étiquette: a 27 × 43.7mm golden-ratio rectangular dress watch, 6.9–7.3mm (preliminary), with concentric CNC-machined grooves. Two new mosaic dials, ten of each: Vermaïque in a rose-gold-plated case, Japanese hand-wound, €1,400; Mopao in steel with custom Roman numerals, Swiss LJP D101, €2,000. Also Nocturne and Ambiance (Japanese, €1,100). Pre-order now.",
+      "Étiquette: a 27 × 43.7mm golden-ratio rectangular dress watch, 6.9–7.3mm (preliminary), with concentric CNC-machined grooves. Two new mosaic dials, ten of each: Vermaïque in a rose-gold-plated case, Japanese hand-wound, €1,400; Mopao in steel with custom Roman numerals, Swiss LJP D101, €2,000. Pre-order now.",
     tagline: "Pre-order",
     hook: "Good taste. Questionable manners.",
     descriptionTitle: "A study in proportion. An exercise in irreverence.",
@@ -1040,8 +1003,8 @@ export const collections: Collection[] = [
       "Good design, much like good manners, is knowing the rules. And knowing precisely when to break them.",
     year: 2026,
     tier: "signature",
-    price: 1100, // "From" price: Nocturne (Japanese)
-    stock: 39, // sum of the variant (dial) stocks below: Vermaïque 10 + Mopao 10 + Nocturne 10 + Ambiance 9
+    price: 1400, // "From" price: Vermaïque (Japanese)
+    stock: 20, // sum of the variant (dial) stocks below: Vermaïque 10 + Mopao 10 (the two note dials off the site since 2026-12-18, Kevin)
     maxStock: 60, // 10 pieces of each dial (Kevin, 2026-10-30); 6 dials since the mosaics (2026-11-23)
     // Soirée and Bourgogne are fully allocated; Nocturne and Ambiance stay on
     // sale next to the mosaics (Kevin, 2026-11-23). Sold-out dials say this
@@ -1067,11 +1030,11 @@ export const collections: Collection[] = [
     ],
     specsTitle: "Not for everyone.",
     specs: {
-      Price: "Vermaïque: €1,400 (Japanese hand-wound) · Mopao: €2,000 (Swiss hand-wound) · Nocturne: €1,100 (Japanese hand-wound) · Ambiance: €1,100 (Japanese hand-wound)",
-      Movement: "Hand-wound · Hours and minutes · Vermaïque, Nocturne and Ambiance: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Mopao: La Joux-Perret LJP D101, Swiss, 50-hour power reserve",
+      Price: "Vermaïque: €1,400 (Japanese hand-wound) · Mopao: €2,000 (Swiss hand-wound)",
+      Movement: "Hand-wound · Hours and minutes · Vermaïque: Pedral-modified Miyota 9015, converted from automatic to manual winding, rectangular 27 × 20.6 × 3.5mm · Mopao: La Joux-Perret LJP D101, Swiss, 50-hour power reserve",
       Case: "27 × 43.7mm · Golden ratio proportions · 6.9–7.3mm thick (preliminary) · Curved to follow the wrist · Subtly asymmetrical rectangle · 316L stainless steel · Vermaïque: rose-gold plated",
       "Case Detail": "Concentric CNC-machined grooves · Brushed surfaces, polished bevels",
-      Dial: "Mosaic of small square tiles shading from silver through gold to rose · Vermaïque: no numerals, only the Pedral name · Mopao: custom distorted Roman numerals and Pedral's signature inner dial frame · Nocturne: black onyx with ivory musical-note indices · Ambiance: ivory with colourful musical-note indices · Soirée and Bourgogne: fully allocated · Famille Royale (Royal Aubergine lacquer, champagne-gold numerals) reserved for existing owners",
+      Dial: "Mosaic of small square tiles shading from silver through gold to rose · Vermaïque: no numerals, only the Pedral name · Mopao: custom distorted Roman numerals and Pedral's signature inner dial frame · Soirée and Bourgogne: fully allocated · Famille Royale (Royal Aubergine lacquer, champagne-gold numerals) reserved for existing owners",
       Hands: "Polished dress-watch hands",
       Crown: "Pedral signature geodesic crown",
       Crystal: "Sapphire with anti-reflective coating",
@@ -1100,11 +1063,11 @@ export const collections: Collection[] = [
     extraFaqs: [
       {
         q: "What will it cost?",
-        a: "Every Étiquette is hand-wound, and each dial comes with one movement. Vermaïque is €1,400, powered by a Miyota 9015 that Pedral converts from automatic to manual winding and reworks into a rectangular movement (27 × 20.6 × 3.5 mm). Mopao is €2,000, powered by the Swiss La Joux-Perret LJP D101. Ten of each. Nocturne and Ambiance (€1,100, Japanese) are still available. Soirée and Bourgogne are fully allocated.",
+        a: "Every Étiquette is hand-wound, and each dial comes with one movement. Vermaïque is €1,400, powered by a Miyota 9015 that Pedral converts from automatic to manual winding and reworks into a rectangular movement (27 × 20.6 × 3.5 mm). Mopao is €2,000, powered by the Swiss La Joux-Perret LJP D101. Ten of each. Soirée and Bourgogne are fully allocated.",
       },
       {
         q: "Does it come with the bracelet?",
-        a: "Yes. Vermaïque, Mopao, Nocturne and Ambiance each come with both the custom-fitted leather strap and the custom-designed bracelet shown here, at no extra cost; on Vermaïque the bracelet is rose-gold plated to match the case. Like the strap, the bracelet tapers from 20 mm to 18 mm, its links are removable so it can be sized to your wrist, and the butterfly clasp has a quick-adjust function for fine-tuning the fit. Final specifications are subject to prototype development.",
+        a: "Yes. Vermaïque and Mopao each come with both the custom-fitted leather strap and the custom-designed bracelet shown here, at no extra cost; on Vermaïque the bracelet is rose-gold plated to match the case. Like the strap, the bracelet tapers from 20 mm to 18 mm, its links are removable so it can be sized to your wrist, and the butterfly clasp has a quick-adjust function for fine-tuning the fit. Final specifications are subject to prototype development.",
       },
       {
         q: "When will it be delivered?",
@@ -1132,21 +1095,17 @@ export const collections: Collection[] = [
     detailImages: [
       "/images/etiquette-vermaique-macro.jpg", // Pose 2 mosaic gold
       "/images/etiquette-mopao-macro.jpg", // Pose 2 mosaic steel
-      "/images/etiquette-nocturne-macro.jpg", // Pose 2 F
-      "/images/etiquette-ambiance-macro.jpg", // Pose 2 G
     ],
     galleryImages: [
       "/images/etiquette-mopao-flat-strap.jpg", // Pose 5 strap mosaic steel
       "/images/etiquette-vermaique-front-strap-wide.jpg", // Pose 7 strap mosaic gold
-      "/images/etiquette-nocturne-flat-bracelet.jpg", // Pose 5 bracelet F
       "/images/etiquette-gold-profile.jpg", // Pose 4 gold
       "/images/etiquette-mopao-front-bracelet.jpg", // Pose 7 bracelet mosaic steel
-      "/images/etiquette-ambiance-flat-strap.jpg", // Pose 5 strap G
       "/images/etiquette-gold-caseback.jpg", // Pose 3 gold, open caseback
       "/images/etiquette-vermaique-flat.jpg", // Pose 5 bracelet mosaic gold
     ],
     galleryAspect: "16 / 9",
-    galleryColumns: 4, // 4 × 2: mosaics + Nocturne/Ambiance (Kevin 2026-11-23: showcase them too)
+    galleryColumns: 3, // 3 × 2: mosaics only since 2026-12-18
     variants: [
       {
         name: "Vermaïque",
@@ -1169,36 +1128,6 @@ export const collections: Collection[] = [
         image: "/images/etiquette-mopao-angle-v2.jpg", // Pose 8 mosaic steel
         heroImage: "/images/etiquette-mopao-front-v2.jpg", // Pose 1 mosaic steel
         heroImages: ["/images/etiquette-mopao-front-strap-v2.jpg", "/images/etiquette-mopao-front-v2.jpg"], // Pose 1 strap ↔ bracelet
-      },
-      {
-        name: "Nocturne",
-        stripePriceId: "price_1UUF7cCfxE1lSBKRNbpTOgfk", // Étiquette — Nocturne · Japanese Hand-Wound (€1,100), Japanese only since 2026-11-07 (Kevin)
-        stock: 10, // still available (Kevin, 2026-11-23)
-        price: 1100,
-        numeralOptions: ["Japanese Hand-Wound"],
-        numeralPriceIds: {
-          "Japanese Hand-Wound": "price_1UUF7cCfxE1lSBKRNbpTOgfk", // Étiquette — Nocturne · Japanese Hand-Wound (€1,100)
-        },
-        description: "Black onyx dial with ivory musical-note indices.",
-        image: "/images/etiquette-nocturne-angle-v2.jpg", // Pose 8 bracelet
-        heroImage: "/images/etiquette-nocturne-front-strap-v2.jpg", // Pose 1 strap
-        heroImages: ["/images/etiquette-nocturne-front-strap-v2.jpg", "/images/etiquette-nocturne-front-bracelet-v2.jpg"], // Pose 1 strap ↔ bracelet
-      },
-      {
-        name: "Ambiance",
-        // Japanese only since 2026-12-18 (Kevin): the Harden order (J0016 H) has 1 Swiss,
-        // already sold (No. 06, Josh), and 9 Japanese.
-        stripePriceId: "price_1UUFARCfxE1lSBKREzsyJnrM", // Étiquette — Ambiance · Japanese Hand-Wound (€1,100)
-        stock: 9, // still available (Kevin, 2026-11-23); No. 06 sold (Swiss)
-        price: 1100,
-        numeralOptions: ["Japanese Hand-Wound"],
-        numeralPriceIds: {
-          "Japanese Hand-Wound": "price_1UUFARCfxE1lSBKREzsyJnrM", // Étiquette — Ambiance · Japanese Hand-Wound (€1,100)
-        },
-        description: "Ivory dial with colourful musical-note indices, a red hour hand and a blue minute hand. The one with questionable manners.",
-        image: "/images/etiquette-ambiance-angle-v2.jpg", // Pose 8 bracelet
-        heroImage: "/images/etiquette-ambiance-front-strap-v2.jpg", // Pose 1 strap
-        heroImages: ["/images/etiquette-ambiance-front-strap-v2.jpg", "/images/etiquette-ambiance-front-bracelet-v2.jpg"], // Pose 1 strap ↔ bracelet
       },
       {
         name: "Soirée",
