@@ -867,7 +867,7 @@ export const collections: Collection[] = [
     variantLabel: "Dial",
     numeralOptionsLabel: "Movement",
     reserveButtonLabel: "Reserve Yours",
-    shipsBy: "Ships end of Q1 2027",
+    shipsBy: "Ships in Q2 2027",
     // Every dial individually numbered, buyer picks the number (Kevin,
     // 2026-11-07). Aventurine and Ituri 1–10.
     editionNumbers: 10,
