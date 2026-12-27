@@ -966,7 +966,7 @@ export const collections: Collection[] = [
   {
     // New model, opened for full-payment pre-order Oct 2026 while still at
     // prototype stage (prototype late Q4 2026 / early Q1 2027, estimated
-    // delivery late Q1 / early Q2 2027, first come first served — confirmed
+    // delivery early to mid Q2 2027 (Kevin 2026-12-27), first come first served — confirmed
     // by Kevin 2026-10-25). Main line: Bourgogne (and Ambiance until 2026-12-18) are Swiss
     // hand-wound LJP D101, €1,800; Soirée and Nocturne are Japanese
     // hand-wound (Pedral-modified Miyota 9015), €1,100 (Kevin, 2026-11-07;
@@ -1016,7 +1016,7 @@ export const collections: Collection[] = [
     badge: "By Reservation",
     urgencyTag: "By reservation",
     reserveButtonLabel: "Reserve Yours",
-    shipsBy: "Estimated delivery: late Q1 / early Q2 2027 · Delivered in order of purchase",
+    shipsBy: "Estimated delivery: early to mid Q2 2027 · Delivered in order of purchase",
     variantLabel: "Dial",
     numeralOptionsLabel: "Movement",
     reassurance: [
@@ -1040,7 +1040,7 @@ export const collections: Collection[] = [
       "Water Resist.": "5 ATM / 50 metres",
       Strap: "Premium leather, lizard-pattern or Epsom · 20mm tapering to 18mm · Custom-fitted concealed lugs · Polished pin buckle",
       Bracelet: "Included · Custom-designed stainless steel bracelet · 20mm tapering to 18mm · Grooved links echoing the case · Removable links for sizing · Butterfly clasp with quick-adjust",
-      Status: "Pre-order · Estimated delivery late Q1 / early Q2 2027, in order of purchase · Final specifications subject to prototype development",
+      Status: "Pre-order · Estimated delivery early to mid Q2 2027, in order of purchase · Final specifications subject to prototype development",
     },
     boxContents: [],
     valueAnchor: "",
@@ -1069,7 +1069,7 @@ export const collections: Collection[] = [
       },
       {
         q: "When will it be delivered?",
-        a: "Delivery is expected between late Q1 and early Q2 2027, following prototype development in late Q4 2026 / early Q1 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
+        a: "Delivery is expected in early to mid Q2 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
       },
       {
         q: "Can I get Famille Royale?",
@@ -1169,7 +1169,7 @@ export const collections: Collection[] = [
     badge: "Owners Only · 21 Pieces",
     urgencyTag: "Owners only · Choose your number",
     reserveButtonLabel: "Reserve Yours",
-    shipsBy: "Estimated delivery: late Q1 / early Q2 2027 · Delivered in order of purchase",
+    shipsBy: "Estimated delivery: early to mid Q2 2027 · Delivered in order of purchase",
     variantLabel: "Dial",
     numeralOptionsLabel: "Movement",
     standalone: true,
@@ -1211,7 +1211,7 @@ export const collections: Collection[] = [
       Strap: "Premium leather, lizard-pattern or Epsom · 20mm tapering to 18mm · Custom-fitted concealed lugs · Polished pin buckle",
       Bracelet: "Included · Custom-designed stainless steel bracelet · 20mm tapering to 18mm · Grooved links echoing the case · Removable links for sizing · Butterfly clasp with quick-adjust",
       Edition: "21 numbered pieces · Your choice of number · Reserved for existing Pedral owners",
-      Status: "Pre-order · Estimated delivery late Q1 / early Q2 2027, in order of purchase · Final specifications subject to prototype development",
+      Status: "Pre-order · Estimated delivery early to mid Q2 2027, in order of purchase · Final specifications subject to prototype development",
     },
     boxContents: [],
     valueAnchor: "",
@@ -1244,7 +1244,7 @@ export const collections: Collection[] = [
       },
       {
         q: "When will it be delivered?",
-        a: "Delivery is expected between late Q1 and early Q2 2027. Pieces are delivered in the order they were purchased. Final specifications are subject to prototype development.",
+        a: "Delivery is expected in early to mid Q2 2027. Pieces are delivered in the order they were purchased. Final specifications are subject to prototype development.",
       },
     ],
     newsletterTitle: "Follow Étiquette from prototype to wrist.",
@@ -1324,7 +1324,7 @@ export const collections: Collection[] = [
     badge: "Nine of Each Dial",
     urgencyTag: "Made to order · Nine of each dial",
     reserveButtonLabel: "Reserve Yours",
-    shipsBy: "Estimated delivery: late Q1 / early Q2 2027 · Delivered in order of purchase",
+    shipsBy: "Estimated delivery: early to mid Q2 2027 · Delivered in order of purchase",
     variantLabel: "Dial",
     numeralOptionsLabel: "Movement",
     standalone: true,
@@ -1362,7 +1362,7 @@ export const collections: Collection[] = [
       Strap: "Premium leather, lizard-pattern or Epsom · 20mm tapering to 18mm · Custom-fitted concealed lugs · Polished pin buckle",
       Bracelet: "Included · Custom-designed stainless steel bracelet · 20mm tapering to 18mm · Grooved links echoing the case · Removable links for sizing · Butterfly clasp with quick-adjust",
       Edition: "Nine of each dial · Made to order · Not part of the standard Étiquette run",
-      Status: "Pre-order · Estimated delivery late Q1 / early Q2 2027, in order of purchase · Final specifications subject to prototype development",
+      Status: "Pre-order · Estimated delivery early to mid Q2 2027, in order of purchase · Final specifications subject to prototype development",
     },
     boxContents: [],
     valueAnchor: "",
@@ -1391,7 +1391,7 @@ export const collections: Collection[] = [
       },
       {
         q: "When will it be delivered?",
-        a: "Delivery is expected between late Q1 and early Q2 2027, following prototype development in late Q4 2026 / early Q1 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
+        a: "Delivery is expected in early to mid Q2 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
       },
       {
         q: "Can I return it?",
@@ -1505,7 +1505,7 @@ export const collections: Collection[] = [
     badge: "Edition of 10",
     urgencyTag: "Made to order · 10 pieces",
     reserveButtonLabel: "Reserve Yours",
-    shipsBy: "Estimated delivery: late Q1 / early Q2 2027 · Delivered in order of purchase",
+    shipsBy: "Estimated delivery: early to mid Q2 2027 · Delivered in order of purchase",
     variantLabel: "Dial",
     standalone: true,
     excludeFromFeed: true, // Kevin: not in the Instagram/Google catalogue
@@ -1530,7 +1530,7 @@ export const collections: Collection[] = [
       "Water Resist.": "5 ATM / 50 metres",
       Strap: "Premium leather, lizard-pattern or Epsom · 20mm tapering to 18mm · Custom-fitted concealed lugs · Polished pin buckle",
       Edition: "10 pieces · Made to order · Not part of the standard Étiquette run",
-      Status: "Pre-order · Estimated delivery late Q1 / early Q2 2027, in order of purchase · Final specifications subject to prototype development",
+      Status: "Pre-order · Estimated delivery early to mid Q2 2027, in order of purchase · Final specifications subject to prototype development",
     },
     boxContents: [],
     valueAnchor: "",
@@ -1555,7 +1555,7 @@ export const collections: Collection[] = [
       },
       {
         q: "When will it be delivered?",
-        a: "Delivery is expected between late Q1 and early Q2 2027, following prototype development in late Q4 2026 / early Q1 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
+        a: "Delivery is expected in early to mid Q2 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
       },
       {
         q: "Can I return it?",
@@ -1621,7 +1621,7 @@ export const collections: Collection[] = [
     badge: "Five of Each Dial",
     urgencyTag: "Made to order · Five of each dial",
     reserveButtonLabel: "Reserve Yours",
-    shipsBy: "Estimated delivery: late Q1 / early Q2 2027 · Delivered in order of purchase",
+    shipsBy: "Estimated delivery: early to mid Q2 2027 · Delivered in order of purchase",
     variantLabel: "Dial",
     standalone: true,
     excludeFromFeed: true, // Kevin: not in the Instagram/Google catalogue
@@ -1656,7 +1656,7 @@ export const collections: Collection[] = [
       "Water Resist.": "5 ATM / 50 metres",
       Strap: "Premium leather, lizard-pattern or Epsom · 20mm tapering to 18mm · Custom-fitted concealed lugs · Polished pin buckle",
       Edition: "Five of each dial · Made to order · Not part of the standard Étiquette run",
-      Status: "Pre-order · Estimated delivery late Q1 / early Q2 2027, in order of purchase · Final specifications subject to prototype development",
+      Status: "Pre-order · Estimated delivery early to mid Q2 2027, in order of purchase · Final specifications subject to prototype development",
     },
     boxContents: [],
     valueAnchor: "",
@@ -1681,7 +1681,7 @@ export const collections: Collection[] = [
       },
       {
         q: "When will it be delivered?",
-        a: "Delivery is expected between late Q1 and early Q2 2027, following prototype development in late Q4 2026 / early Q1 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
+        a: "Delivery is expected in early to mid Q2 2027. Pieces are delivered in the order they were purchased — first come, first served. Final specifications, materials and availability are subject to prototype development.",
       },
       {
         q: "Can I return it?",
